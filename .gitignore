@@ -1,0 +1,21 @@
+# Runtime data
+*.log
+*.pid
+*.lock
+
+# Generated monitoring data
+code/data/
+code/runtime/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
